@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# env / secrets — อย่าให้ API key หลุด
+.env
+.env.local
+.env.*.local
+*.key
+
+# build output
+dist/
+build/
+out/
+.next/
+coverage/
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# misc
+*.tmp
+.cache/
